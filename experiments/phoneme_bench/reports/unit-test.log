@@ -1,0 +1,17 @@
+test_ambiguous_human_reference_not_negative (test_benchmark.Tests.test_ambiguous_human_reference_not_negative) ... ok
+test_audio_content_hash (test_benchmark.Tests.test_audio_content_hash) ... ok
+test_edit_distance (test_benchmark.Tests.test_edit_distance) ... ok
+test_exact_metrics_and_unknown (test_benchmark.Tests.test_exact_metrics_and_unknown) ... ok
+test_explicit_ipa (test_benchmark.Tests.test_explicit_ipa) ... ok
+test_leakage_and_provenance (test_benchmark.Tests.test_leakage_and_provenance) ... ok
+test_manual_reader_realized_not_expected (test_benchmark.Tests.test_manual_reader_realized_not_expected) ... ok
+test_no_reference_input (test_benchmark.Tests.test_no_reference_input) ... ok
+test_per_aggregates (test_benchmark.Tests.test_per_aggregates) ... ok
+test_prediction_validation (test_benchmark.Tests.test_prediction_validation) ... ok
+test_speaker_cluster_bootstrap (test_benchmark.Tests.test_speaker_cluster_bootstrap) ... ok
+test_substitute_literal (test_benchmark.Tests.test_substitute_literal) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.006s
+
+OK

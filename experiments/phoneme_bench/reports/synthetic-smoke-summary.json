@@ -1,0 +1,80 @@
+{
+  "chimera-smoke/development/contrast": {
+    "examples": 7,
+    "speakers": 1,
+    "phones": {
+      "ɹ": 2,
+      "w": 2,
+      "l": 2,
+      "<unk>": 1
+    },
+    "confirmatory_minimum_met": false
+  },
+  "chimera-smoke/development/sequence": {
+    "examples": 6,
+    "speakers": 1,
+    "phones": {
+      "ɹ": 2,
+      "æ": 3,
+      "b": 3,
+      "ɪ": 3,
+      "t": 3,
+      "w": 2,
+      "l": 2,
+      "i": 3
+    },
+    "confirmatory_minimum_met": false
+  },
+  "chimera-smoke/test/contrast": {
+    "examples": 7,
+    "speakers": 1,
+    "phones": {
+      "ɹ": 2,
+      "w": 2,
+      "l": 2,
+      "<unk>": 1
+    },
+    "confirmatory_minimum_met": false
+  },
+  "chimera-smoke/test/sequence": {
+    "examples": 6,
+    "speakers": 1,
+    "phones": {
+      "ɹ": 2,
+      "æ": 3,
+      "b": 3,
+      "ɪ": 3,
+      "t": 3,
+      "w": 2,
+      "l": 2,
+      "i": 3
+    },
+    "confirmatory_minimum_met": false
+  },
+  "chimera-smoke/train/contrast": {
+    "examples": 7,
+    "speakers": 1,
+    "phones": {
+      "ɹ": 2,
+      "w": 2,
+      "l": 2,
+      "<unk>": 1
+    },
+    "confirmatory_minimum_met": false
+  },
+  "chimera-smoke/train/sequence": {
+    "examples": 6,
+    "speakers": 1,
+    "phones": {
+      "ɹ": 2,
+      "æ": 3,
+      "b": 3,
+      "ɪ": 3,
+      "t": 3,
+      "w": 2,
+      "l": 2,
+      "i": 3
+    },
+    "confirmatory_minimum_met": false
+  }
+}

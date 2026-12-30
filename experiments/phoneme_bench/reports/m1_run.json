@@ -1,0 +1,30 @@
+{
+  "cli_smoke_passed": true,
+  "code_base": "bb9e6a26bfb5b054dae73226f9deb46bb6fae858",
+  "confirmatory_real_data_gate": "pending authorized human-manual dataset; insufficient confirmatory labels",
+  "files": {
+    "PROTOCOL.md": "86b55e4757269bd0944f9ee9ba9746b93688b53bf6298bc85fdd6ab9c9ab0d33",
+    "benchmark.py": "f77c4e2134b8ec8139c324965834a86af8efd10f7b0161c7db5fcbf170be221b",
+    "exploratory_probe.py": "c06ffeb7bca140b59b3dfdcc9ec18685ef6690efe18656c50ef8b66d1936b2f0",
+    "prepare.py": "7775e9242d42d0a2ef4adfc91385592c05a09728d6df481d8f8e0efed08700ee",
+    "test_benchmark.py": "3fbc7836bb63dedc06acef8bfe91dc60a3c124ffaddcc0e76cbde8c1f2d69f62"
+  },
+  "infrastructure": "passed",
+  "manifests": {
+    "synthetic-registry.json": "4d29702cb6bbc33ef2083c7f70253f270c2390b4845d0df3149f5391b6d601b0",
+    "synthetic.jsonl": "accdd4f49f940aa97626aa722b44f6ac20d8aab574fd5fde37e8f4dffcde2dbb",
+    "tsp-registry.json": "629ed8ce981966fcdff9c7fad1c41693d655ec5cc547085eef25ebf79382c52d",
+    "tsp.jsonl": "7f82ffbc7ad20ce658bae8103d944803b8f99b8db0ae2fc8d0f19165cd877ba9"
+  },
+  "matching_chimera": "eed4a5ff2695ad151df2210d012b2a4ab584f099",
+  "milestone": "M1",
+  "no_audio_or_restricted_data_in_repo": true,
+  "unit_tests": 12,
+  "unit_tests_passed": true,
+  "warnings": [
+    "TSP is previously seen forced-alignment development data, not a held-out literal phone test.",
+    "Synthetic templates are an acoustic matching probe, not physical-gradient inversion.",
+    "Golden scorer numbers validate software only.",
+    "L2-ARCTIC requires authorized access; sample counts/accuracy not verified."
+  ]
+}
