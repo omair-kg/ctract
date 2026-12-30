@@ -1,0 +1,21 @@
+{
+  "after_sha256": "8584b2bb624e17d619a6f83c3a7c37c349af46616f3f24f426f4d35060eba16e",
+  "before_sha256": "5f8defc427244f554c4fdaae26a372be503f9fb42a8756959e397540081cbd90",
+  "ci95": [
+    0.04782441134360697,
+    0.09497778015105096
+  ],
+  "improvement": 0.07213678814689983,
+  "iterations": 1000,
+  "manifest_sha256": "7f82ffbc7ad20ce658bae8103d944803b8f99b8db0ae2fc8d0f19165cd877ba9",
+  "metric": "balanced_accuracy",
+  "registry_sha256": "629ed8ce981966fcdff9c7fad1c41693d655ec5cc547085eef25ebf79382c52d",
+  "seed": 2026,
+  "selection": {
+    "corpus": null,
+    "split": "development",
+    "task": "contrast"
+  },
+  "speakers": 23,
+  "valid_draws": 1000
+}

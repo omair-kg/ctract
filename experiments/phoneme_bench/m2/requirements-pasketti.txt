@@ -1,0 +1,4 @@
+-r requirements.txt
+transformers==4.57.3
+# CPU environment used torch==2.7.1+cpu from the PyTorch CPU index.
+# Install the appropriate torch build before this file.
