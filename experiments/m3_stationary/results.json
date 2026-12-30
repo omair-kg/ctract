@@ -1,0 +1,153 @@
+{
+  "scope": "Independent bounded stationary multisine Rust audio; fixed remaining anatomy/source, known aligned clock. Not moving speech, complete M3, or physiological validity.",
+  "seed": 312026,
+  "oracle_revision": "eed4a5ff2695ad151df2210d012b2a4ab584f099",
+  "oracle_sha256": "88b58e57666b0505e281e632d27c526e529babab1a750924816547fa91d938ee",
+  "source_sha256": "0cb1471e30d253c53cca3bd7e9e8672d8af002ebc42614ea4ad354f2812b11c0",
+  "code_sha256": "3cc6dd8209787acf8c66322192f1e5bc16e855a17f016cad1ad5c79ff57fb9d6",
+  "torch": "2.7.1+cpu",
+  "numpy": "2.3.5",
+  "hardware": "x86_64",
+  "thread_count": 2,
+  "grid_steps_per_dimension": 5,
+  "optimization_steps": 35,
+  "multi_starts": 3,
+  "bounds": {
+    "jaw": [
+      0.3,
+      1.2
+    ],
+    "lip_aperture": [
+      0.35,
+      1.3
+    ],
+    "larynx": [
+      -0.65,
+      0.65
+    ],
+    "flow_gain": [
+      0.25,
+      4.0
+    ]
+  },
+  "normalized_geometry_error_denominator": {
+    "jaw": 2.7,
+    "lip_aperture": 2.8,
+    "larynx": 3.2
+  },
+  "gain_model": "analytic bounded positive gain",
+  "phase_weight": 0.2,
+  "targets": 100,
+  "observed_sha256": "1efb460eb3ae602bca465d706664accc6523cd4d8e1974ea5e9414b9d21a2a0f",
+  "truth_sha256": "17c48e220824342ee9f6baa71ed8081d06d8b6c483c38f6df7e44eca7e9ff98a",
+  "predictions_sha256": "e72526cd88bfa5b91b8d0e8a4e9849ce496ba2431c48250d580444ff6eddb8e6",
+  "parallel_code_sha256": "827020b96b23f3f5017fca36da68a22cb4baef5b65afcb5268257fe5a6b3a5c6",
+  "original_batch_size": 8,
+  "shards": [
+    {
+      "start": 0,
+      "end_exclusive": 32,
+      "fit_s": 583.063728975,
+      "observed_sha256": "0535d0fef46643e6143bbef2dd1cd91b324f3c237d23f66f8403bdc7dceabf6a",
+      "prediction_sha256": "0b8cbe5bd0f8ad241f7258d23fde56bc92422954bf766363670d45cf0105533a"
+    },
+    {
+      "start": 32,
+      "end_exclusive": 64,
+      "fit_s": 574.1957883140001,
+      "observed_sha256": "3b71e2f1d73857570ded0bc5bc6132cb1f0b00fa2a645e510f2c27aae742ac78",
+      "prediction_sha256": "c044116fa00967ab699caef911ecc7be51127dd121f2d55185a9478735def90a"
+    },
+    {
+      "start": 64,
+      "end_exclusive": 100,
+      "fit_s": 629.912600161,
+      "observed_sha256": "6cb4883aa34a6d4c3169b374ddfd30ccfd6c06bddb2a084a7f3c119af6a40c8a",
+      "prediction_sha256": "ef17648d0160ef6ff34049bfdb38999b634dc06f0822628d8db85d5f4313ee99"
+    }
+  ],
+  "generation_s": 5.366688264000004,
+  "parallel_wall_s": 632.3681335200001,
+  "aggregate_worker_fit_s": 1787.17211745,
+  "median_mean_geometry_error": 0.008341991560498994,
+  "median_loss_reduction": 0.9991339651958488,
+  "fraction_finite_within_bounds": 1.0,
+  "fraction_settled": 1.0,
+  "median_gain_absolute_error": 0.00846487610122687,
+  "median_objective": 0.0003203157473077444,
+  "p90_mean_geometry_error": 0.03758630321482086,
+  "restricted_stationary_gate_passed": true,
+  "M3_full_gate_passed": false,
+  "original_full_report_sha256": "e7689e2617614eb5c6f0648f1e673dcb4d5951134f54dfd6b2c1fa2c56feebc0",
+  "cases_jsonl_sha256": "40b3272e4596cffcded3bfafab21925d87257b266e7b9c40a823f3e3b667f37e",
+  "summarize_code_sha256": "56c4817046d705544111a1978e55182d72943a2afd382df46924ae5a1d3dc309",
+  "descriptive_diagnostics": {
+    "scope": "Exploratory diagnostics only; not additional pass criteria. No human data.",
+    "per_control_global_range_normalized_absolute_error": {
+      "jaw": {
+        "median": 0.013979204044971424,
+        "p90": 0.05935555919128616,
+        "max": 0.2743230474252274
+      },
+      "lip_aperture": {
+        "median": 0.0037006908412985256,
+        "p90": 0.0532756641746217,
+        "max": 0.28110519946736784
+      },
+      "larynx": {
+        "median": 0.0016909732457080252,
+        "p90": 0.01099217304336933,
+        "max": 0.04292481013858696
+      }
+    },
+    "per_case_mean_global_range_normalized_error": {
+      "median": 0.008341991560498994,
+      "p90": 0.03758630321482086,
+      "max": 0.19945101901039408
+    },
+    "per_case_max_control_normalized_error": {
+      "median": 0.016747545440215176,
+      "p90": 0.07461269820883318,
+      "max": 0.28110519946736784
+    },
+    "gain_absolute_error": {
+      "median": 0.00846487610122687,
+      "p90": 0.057316527183830984,
+      "max": 0.1818317717299125
+    },
+    "settling_relative_difference": {
+      "median": 1.39010085433756e-05,
+      "p90": 0.00027618757224912895,
+      "max": 0.0004766714421056736
+    },
+    "objective": {
+      "median": 0.0003203157473077444,
+      "p90": 0.005505287127442064,
+      "max": 0.048381855571297414
+    },
+    "count_mean_geometry_error_at_most_0_05": 94,
+    "count_mean_geometry_error_at_most_0_10": 98,
+    "count_loss_reduction_at_least_0_80_but_geometry_error_above_0_10": 2,
+    "selected_start_counts": {
+      "0": 22,
+      "1": 34,
+      "2": 44
+    },
+    "near_residual_different_start_diagnostic": {
+      "rule": "alternate objective <= 1.05*selected + 1e-4 and max global-range normalized control separation >= 0.05",
+      "case_count": 3,
+      "ids": [
+        15,
+        28,
+        75
+      ]
+    },
+    "worst_five_case_ids_by_mean_geometry_error": [
+      95,
+      86,
+      39,
+      44,
+      64
+    ]
+  }
+}
