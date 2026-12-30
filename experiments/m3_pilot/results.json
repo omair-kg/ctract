@@ -1,0 +1,383 @@
+{
+  "scope": "Development pilot on previously seen shipped Rust fixture; no independent targets or human claims",
+  "fixture_sha256": "a143b6265e084f46909c7a217c475e42c4613b299a13ec89090bdb23c082683b",
+  "fixture_revision": "eed4a5ff2695",
+  "code_sha256": "1926acffbdd980296459aa06d638c68e0dff159c0af1387796ee48b47cd5ca92",
+  "torch": "2.7.1+cpu",
+  "numpy": "2.3.5",
+  "cpu": "x86_64",
+  "threads": 2,
+  "steps": 30,
+  "bounds": {
+    "jaw": [
+      -0.1,
+      2.6
+    ],
+    "lip_aperture": [
+      -0.4,
+      2.4
+    ],
+    "larynx": [
+      -1.6,
+      1.6
+    ],
+    "flow_gain": [
+      0.25,
+      4.0
+    ]
+  },
+  "cases": [
+    {
+      "condition": "clean",
+      "start": 0,
+      "initial_controls": {
+        "jaw": 0.85,
+        "lip_aperture": 1.05,
+        "larynx": 0.2,
+        "flow_gain": 1.1
+      },
+      "phase_weight": 0.2,
+      "initial_loss": 0.45088645575964187,
+      "final_loss": 6.013716868878782e-08,
+      "magnitude_loss": 4.171177778191689e-08,
+      "complex_loss": 9.212695453435466e-08,
+      "loss_reduction_fraction": 0.9999998666245838,
+      "estimated_controls": {
+        "jaw": 0.6006856885784048,
+        "lip_aperture": 0.7004308871007053,
+        "larynx": 4.10022827714851e-05,
+        "flow_gain": 0.9996756492761157
+      },
+      "expected_controls": {
+        "jaw": 0.6,
+        "lip_aperture": 0.7,
+        "larynx": 0.0,
+        "flow_gain": 1.0
+      },
+      "normalized_absolute_error": {
+        "jaw": 0.00025395873274251335,
+        "lip_aperture": 0.0001538882502519212,
+        "larynx": 1.2813213366089093e-05,
+        "flow_gain": 8.649352636913576e-05
+      },
+      "mean_anatomical_control_error": 0.00014022006545350788,
+      "max_anatomical_control_error": 0.00025395873274251335,
+      "finite_within_bounds": true,
+      "closure_calls": 23,
+      "runtime_s": 8.759835076000002
+    },
+    {
+      "condition": "clean",
+      "start": 1,
+      "initial_controls": {
+        "jaw": 1.2,
+        "lip_aperture": 0.35,
+        "larynx": -0.3,
+        "flow_gain": 0.8
+      },
+      "phase_weight": 0.2,
+      "initial_loss": 1.7629827633160682,
+      "final_loss": 0.0892392691390291,
+      "magnitude_loss": 0.03762936087413996,
+      "complex_loss": 0.25804954132444563,
+      "loss_reduction_fraction": 0.9493816553423499,
+      "estimated_controls": {
+        "jaw": 1.0218504577755034,
+        "lip_aperture": 0.2901789262500344,
+        "larynx": 0.07008656359584009,
+        "flow_gain": 1.144827108309443
+      },
+      "expected_controls": {
+        "jaw": 0.6,
+        "lip_aperture": 0.7,
+        "larynx": 0.0,
+        "flow_gain": 1.0
+      },
+      "normalized_absolute_error": {
+        "jaw": 0.15624091028722348,
+        "lip_aperture": 0.14636466919641627,
+        "larynx": 0.021902051123700028,
+        "flow_gain": 0.038620562215851466
+      },
+      "mean_anatomical_control_error": 0.10816921020244659,
+      "max_anatomical_control_error": 0.15624091028722348,
+      "finite_within_bounds": true,
+      "closure_calls": 38,
+      "runtime_s": 12.759216451000015
+    },
+    {
+      "condition": "clean",
+      "start": 2,
+      "initial_controls": {
+        "jaw": 0.2,
+        "lip_aperture": 1.25,
+        "larynx": 0.5,
+        "flow_gain": 1.4
+      },
+      "phase_weight": 0.2,
+      "initial_loss": 2.153304727485925,
+      "final_loss": 6.013723938241564e-08,
+      "magnitude_loss": 4.168954894792663e-08,
+      "complex_loss": 9.223845217244505e-08,
+      "loss_reduction_fraction": 0.9999999720721184,
+      "estimated_controls": {
+        "jaw": 0.6006879736498316,
+        "lip_aperture": 0.7004305284126061,
+        "larynx": 4.150548363712758e-05,
+        "flow_gain": 0.999675434857114
+      },
+      "expected_controls": {
+        "jaw": 0.6,
+        "lip_aperture": 0.7,
+        "larynx": 0.0,
+        "flow_gain": 1.0
+      },
+      "normalized_absolute_error": {
+        "jaw": 0.00025480505549320046,
+        "lip_aperture": 0.00015376014735934182,
+        "larynx": 1.297046363660237e-05,
+        "flow_gain": 8.655070476960939e-05
+      },
+      "mean_anatomical_control_error": 0.0001405118888297149,
+      "max_anatomical_control_error": 0.00025480505549320046,
+      "finite_within_bounds": true,
+      "closure_calls": 30,
+      "runtime_s": 9.929926436000017
+    },
+    {
+      "condition": "gain_1.4",
+      "start": 0,
+      "initial_controls": {
+        "jaw": 0.85,
+        "lip_aperture": 1.05,
+        "larynx": 0.2,
+        "flow_gain": 1.1
+      },
+      "phase_weight": 0.2,
+      "initial_loss": 0.18485788225399083,
+      "final_loss": 6.013725932141363e-08,
+      "magnitude_loss": 4.169576056944065e-08,
+      "complex_loss": 9.220749375986495e-08,
+      "loss_reduction_fraction": 0.9999996746838242,
+      "estimated_controls": {
+        "jaw": 0.6006857446291304,
+        "lip_aperture": 0.7004307507286102,
+        "larynx": 4.114757444284578e-05,
+        "flow_gain": 1.3995453168902403
+      },
+      "expected_controls": {
+        "jaw": 0.6,
+        "lip_aperture": 0.7,
+        "larynx": 0.0,
+        "flow_gain": 1.4
+      },
+      "normalized_absolute_error": {
+        "jaw": 0.0002539794922705195,
+        "lip_aperture": 0.00015383954593221696,
+        "larynx": 1.2858617013389306e-05,
+        "flow_gain": 0.00012124882926922709
+      },
+      "mean_anatomical_control_error": 0.00014022588507204192,
+      "max_anatomical_control_error": 0.0002539794922705195,
+      "finite_within_bounds": true,
+      "closure_calls": 25,
+      "runtime_s": 8.083086904999988
+    },
+    {
+      "condition": "gain_1.4",
+      "start": 1,
+      "initial_controls": {
+        "jaw": 1.2,
+        "lip_aperture": 0.35,
+        "larynx": -0.3,
+        "flow_gain": 0.8
+      },
+      "phase_weight": 0.2,
+      "initial_loss": 1.1263308548859499,
+      "final_loss": 0.09020878878292904,
+      "magnitude_loss": 0.038529215296997925,
+      "complex_loss": 0.2583978674296556,
+      "loss_reduction_fraction": 0.9199091560072166,
+      "estimated_controls": {
+        "jaw": 1.1305941461542792,
+        "lip_aperture": 0.3013491480143573,
+        "larynx": 0.08045900539315243,
+        "flow_gain": 1.5608695763313791
+      },
+      "expected_controls": {
+        "jaw": 0.6,
+        "lip_aperture": 0.7,
+        "larynx": 0.0,
+        "flow_gain": 1.4
+      },
+      "normalized_absolute_error": {
+        "jaw": 0.1965163504275108,
+        "lip_aperture": 0.14237530428058667,
+        "larynx": 0.025143439185360134,
+        "flow_gain": 0.04289855368836779
+      },
+      "mean_anatomical_control_error": 0.12134503129781919,
+      "max_anatomical_control_error": 0.1965163504275108,
+      "finite_within_bounds": true,
+      "closure_calls": 38,
+      "runtime_s": 12.973597759
+    },
+    {
+      "condition": "shift_8_samples",
+      "start": 0,
+      "initial_controls": {
+        "jaw": 0.85,
+        "lip_aperture": 1.05,
+        "larynx": 0.2,
+        "flow_gain": 1.1
+      },
+      "phase_weight": 0.2,
+      "initial_loss": 0.4480501710406565,
+      "final_loss": 0.13301813816268282,
+      "magnitude_loss": 0.03489431574208919,
+      "complex_loss": 0.49061911210296816,
+      "loss_reduction_fraction": 0.7031177605540684,
+      "estimated_controls": {
+        "jaw": 0.8634001026384716,
+        "lip_aperture": 0.7842873115378884,
+        "larynx": 0.13889090201446597,
+        "flow_gain": 0.7845083456748367
+      },
+      "expected_controls": {
+        "jaw": 0.6,
+        "lip_aperture": 0.7,
+        "larynx": 0.0,
+        "flow_gain": 1.0
+      },
+      "normalized_absolute_error": {
+        "jaw": 0.09755559356980428,
+        "lip_aperture": 0.030102611263531604,
+        "larynx": 0.043403406879520615,
+        "flow_gain": 0.05746444115337687
+      },
+      "mean_anatomical_control_error": 0.05702053723761883,
+      "max_anatomical_control_error": 0.09755559356980428,
+      "finite_within_bounds": true,
+      "closure_calls": 21,
+      "runtime_s": 7.062847265000016
+    },
+    {
+      "condition": "shift_8_samples",
+      "start": 0,
+      "initial_controls": {
+        "jaw": 0.85,
+        "lip_aperture": 1.05,
+        "larynx": 0.2,
+        "flow_gain": 1.1
+      },
+      "phase_weight": 0.0,
+      "initial_loss": 0.26850667154630864,
+      "final_loss": 5.207671272756815e-08,
+      "magnitude_loss": 5.207671272756815e-08,
+      "complex_loss": 0.8560864723120252,
+      "loss_reduction_fraction": 0.9999998060505818,
+      "estimated_controls": {
+        "jaw": 0.6009129873059421,
+        "lip_aperture": 0.7005584163414323,
+        "larynx": 3.0393873177603226e-05,
+        "flow_gain": 0.9992778245477616
+      },
+      "expected_controls": {
+        "jaw": 0.6,
+        "lip_aperture": 0.7,
+        "larynx": 0.0,
+        "flow_gain": 1.0
+      },
+      "normalized_absolute_error": {
+        "jaw": 0.00033814344664523583,
+        "lip_aperture": 0.00019943440765442445,
+        "larynx": 9.498085368001008e-06,
+        "flow_gain": 0.00019258012059690798
+      },
+      "mean_anatomical_control_error": 0.00018235864655588712,
+      "max_anatomical_control_error": 0.00033814344664523583,
+      "finite_within_bounds": true,
+      "closure_calls": 23,
+      "runtime_s": 7.297087013999999
+    },
+    {
+      "condition": "8k_roundtrip",
+      "start": 0,
+      "initial_controls": {
+        "jaw": 0.85,
+        "lip_aperture": 1.05,
+        "larynx": 0.2,
+        "flow_gain": 1.1
+      },
+      "phase_weight": 0.2,
+      "initial_loss": 8.059030418326044,
+      "final_loss": 0.3196889849260761,
+      "magnitude_loss": 0.23336938000008317,
+      "complex_loss": 0.4315980246299646,
+      "loss_reduction_fraction": 0.9603315822956678,
+      "estimated_controls": {
+        "jaw": 0.264461128412797,
+        "lip_aperture": 0.5495213323283037,
+        "larynx": -0.24472272126516836,
+        "flow_gain": 0.3417759673604468
+      },
+      "expected_controls": {
+        "jaw": 0.6,
+        "lip_aperture": 0.7,
+        "larynx": 0.0,
+        "flow_gain": 1.0
+      },
+      "normalized_absolute_error": {
+        "jaw": 0.1242736561434085,
+        "lip_aperture": 0.0537423813113201,
+        "larynx": 0.07647585039536511,
+        "flow_gain": 0.17552640870388087
+      },
+      "mean_anatomical_control_error": 0.08483062928336456,
+      "max_anatomical_control_error": 0.1242736561434085,
+      "finite_within_bounds": true,
+      "closure_calls": 34,
+      "runtime_s": 11.806158114999988
+    },
+    {
+      "condition": "8k_roundtrip",
+      "start": 1,
+      "initial_controls": {
+        "jaw": 1.2,
+        "lip_aperture": 0.35,
+        "larynx": -0.3,
+        "flow_gain": 0.8
+      },
+      "phase_weight": 0.2,
+      "initial_loss": 7.041988269482347,
+      "final_loss": 0.7705611095000341,
+      "magnitude_loss": 0.5980080394224091,
+      "complex_loss": 0.8627653503881249,
+      "loss_reduction_fraction": 0.8905762009233398,
+      "estimated_controls": {
+        "jaw": 1.2278090111124944,
+        "lip_aperture": 0.3621678331618896,
+        "larynx": 0.7841974229723006,
+        "flow_gain": 0.4555495494672934
+      },
+      "expected_controls": {
+        "jaw": 0.6,
+        "lip_aperture": 0.7,
+        "larynx": 0.0,
+        "flow_gain": 1.0
+      },
+      "normalized_absolute_error": {
+        "jaw": 0.2325218559675905,
+        "lip_aperture": 0.12065434529932513,
+        "larynx": 0.24506169467884392,
+        "flow_gain": 0.14518678680872174
+      },
+      "mean_anatomical_control_error": 0.19941263198191983,
+      "max_anatomical_control_error": 0.24506169467884392,
+      "finite_within_bounds": true,
+      "closure_calls": 43,
+      "runtime_s": 15.35939777499999
+    }
+  ],
+  "M3_gate_passed": false
+}
