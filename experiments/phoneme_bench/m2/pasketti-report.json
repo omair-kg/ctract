@@ -1,0 +1,99 @@
+{
+  "alignment_sha256": "5ca7724c346cd861486e73e0706e156a940feb9d631e65842174ab2eea15a3b2",
+  "batch": 16,
+  "code_sha256": "3083f01e85bd6ada15ec07518910e57530bf2d97b53242fab76b8a0aaebaee34",
+  "confirmatory_gate_passed": false,
+  "contrast": {
+    "ambiguous_reference_segments": 0,
+    "balanced_accuracy": 0.868155326170915,
+    "confusion": {
+      "l": {
+        "<unk>": 4,
+        "b": 35,
+        "i": 1,
+        "j": 2,
+        "l": 232,
+        "m": 13,
+        "n": 16,
+        "o": 1,
+        "p": 5,
+        "u": 1,
+        "w": 20,
+        "ð": 5,
+        "ə": 2,
+        "ɡ": 1,
+        "ɹ": 3
+      },
+      "w": {
+        "<unk>": 93,
+        "b": 5,
+        "i": 1,
+        "j": 8,
+        "m": 14,
+        "n": 1,
+        "o": 3,
+        "p": 2,
+        "u": 7,
+        "w": 554,
+        "ə": 1,
+        "ɚ": 6,
+        "ɡ": 2,
+        "ɪ": 1,
+        "ɹ": 6,
+        "ʌ": 1
+      },
+      "ɹ": {
+        "<unk>": 3,
+        "b": 5,
+        "d": 3,
+        "i": 1,
+        "m": 1,
+        "n": 1,
+        "ɹ": 288,
+        "θ": 1
+      }
+    },
+    "coverage": 0.9258710155670867,
+    "false_accept_rate": 0.06744868035190615,
+    "n": 1349,
+    "negatives": 341,
+    "recall": {
+      "w": 0.7858156028368795,
+      "ɹ": 0.9504950495049505
+    },
+    "selective_accuracy": 0.8598879103282626
+  },
+  "contrast_ci": {
+    "ci95": [
+      0.8456800324883383,
+      0.8892110812893399
+    ],
+    "draws": 2000,
+    "seed": 2026,
+    "unit": "speaker"
+  },
+  "contrast_runtime_s": 70.24460932799997,
+  "decoding": "raw greedy CTC, first emitted token for crop, no LM/lexicon",
+  "full_utterance_character_proxy": {
+    "character_error_rate": 0.1167192429022082,
+    "decoding_runtime_s": 33.53147698199996,
+    "edit_counts": {
+      "deletions": 26,
+      "insertions": 1,
+      "reference_phones": 1268,
+      "substitutions": 121
+    },
+    "seconds": 108.00989583333333,
+    "speakers": 23,
+    "utterances": 46
+  },
+  "manifest_sha256": "7f82ffbc7ad20ce658bae8103d944803b8f99b8db0ae2fc8d0f19165cd877ba9",
+  "model": "drivendata/pasketti-phonetic",
+  "registry_sha256": "629ed8ce981966fcdff9c7fad1c41693d655ec5cc547085eef25ebf79382c52d",
+  "revision": "675dfe392a2af7050f1374eeab4458cb1f003b3e",
+  "scope": "Frozen child-trained model, adult TSP development only; forced-aligned reference, no confirmatory result.",
+  "threads": 4,
+  "torch": "2.7.1+cpu",
+  "transformers": "4.57.3",
+  "weights_sha256": "5b3eb5a1b7e03e25dc816ae891f18eeffa239d715a5868010b07973a077b5134"
+}

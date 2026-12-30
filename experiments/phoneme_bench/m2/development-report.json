@@ -1,0 +1,202 @@
+{
+  "candidates": [
+    [
+      "logistic",
+      0.1
+    ],
+    [
+      "logistic",
+      1.0
+    ],
+    [
+      "logistic",
+      10.0
+    ],
+    [
+      "rbf",
+      1.0
+    ],
+    [
+      "rbf",
+      10.0
+    ],
+    [
+      "rbf",
+      100.0
+    ]
+  ],
+  "code_sha256": "c8fb5d189452d2ea0a484de5c78690dc2703ef39df7f98f25a4b1a7a5796e637",
+  "code_version": "m2-acoustic-crop-v1",
+  "confirmatory_gate_passed": false,
+  "feature_dim": 300,
+  "final_candidate": [
+    "rbf",
+    1.0
+  ],
+  "full_development_selection_macro3": [
+    0.8749941981157622,
+    0.8592363011181009,
+    0.844893617707687,
+    0.9082637433269752,
+    0.9004848597419798,
+    0.9004848597419798
+  ],
+  "macro3": 0.9083863362314268,
+  "manifest_sha256": "7f82ffbc7ad20ce658bae8103d944803b8f99b8db0ae2fc8d0f19165cd877ba9",
+  "metrics": {
+    "contrast": {
+      "ambiguous_reference_segments": 0,
+      "balanced_accuracy": 0.9402921143178148,
+      "confusion": {
+        "l": {
+          "l": 288,
+          "w": 46,
+          "ɹ": 7
+        },
+        "w": {
+          "l": 23,
+          "w": 672,
+          "ɹ": 10
+        },
+        "ɹ": {
+          "l": 6,
+          "w": 16,
+          "ɹ": 281
+        }
+      },
+      "coverage": 1.0,
+      "false_accept_rate": 0.15542521994134897,
+      "n": 1349,
+      "negatives": 341,
+      "recall": {
+        "w": 0.9531914893617022,
+        "ɹ": 0.9273927392739274
+      },
+      "selective_accuracy": 0.9199406968124537
+    },
+    "sequence": {
+      "deletions": 0,
+      "insertions": 0,
+      "n": 0,
+      "phone_error_rate": null,
+      "reference_phones": 0,
+      "substitutions": 0,
+      "unknown_reference_phones": 0
+    }
+  },
+  "model_sha256": "e002dfc03a374617d18b60b6ef29e1c1d866c6b21d9c662d5f4071a1086408a6",
+  "n": 1349,
+  "numpy": "2.3.5",
+  "outer_folds": [
+    {
+      "inner_macro3": [
+        0.8762322438266645,
+        0.8570943127367734,
+        0.8553514369500297,
+        0.9034111700235781,
+        0.9078497812600576,
+        0.9078497812600576
+      ],
+      "n_validation": 246,
+      "selected": [
+        "rbf",
+        10.0
+      ],
+      "train_speakers": 19,
+      "validation_macro3": 0.9441830065359477,
+      "validation_speakers": 4
+    },
+    {
+      "inner_macro3": [
+        0.8823612822468657,
+        0.8606952080838203,
+        0.8586710603974032,
+        0.9101187106891104,
+        0.8953965057242753,
+        0.8953965057242753
+      ],
+      "n_validation": 278,
+      "selected": [
+        "rbf",
+        1.0
+      ],
+      "train_speakers": 18,
+      "validation_macro3": 0.9112741715043505,
+      "validation_speakers": 5
+    },
+    {
+      "inner_macro3": [
+        0.8831288048721752,
+        0.8736520159238689,
+        0.8714652533015347,
+        0.9148058174726105,
+        0.9031456274460853,
+        0.9031456274460853
+      ],
+      "n_validation": 299,
+      "selected": [
+        "rbf",
+        1.0
+      ],
+      "train_speakers": 18,
+      "validation_macro3": 0.9189613025229463,
+      "validation_speakers": 5
+    },
+    {
+      "inner_macro3": [
+        0.8738943991421255,
+        0.8568477571124511,
+        0.8493934412218653,
+        0.9072998237855031,
+        0.900899340969926,
+        0.900899340969926
+      ],
+      "n_validation": 236,
+      "selected": [
+        "rbf",
+        1.0
+      ],
+      "train_speakers": 19,
+      "validation_macro3": 0.9258902103646558,
+      "validation_speakers": 4
+    },
+    {
+      "inner_macro3": [
+        0.875219756355842,
+        0.8661750812928992,
+        0.8590142578229908,
+        0.908887983136478,
+        0.9059793998847475,
+        0.9059793998847475
+      ],
+      "n_validation": 290,
+      "selected": [
+        "rbf",
+        1.0
+      ],
+      "train_speakers": 18,
+      "validation_macro3": 0.8554291133238502,
+      "validation_speakers": 5
+    }
+  ],
+  "platform": "x86_64",
+  "predictions_sha256": "8584b2bb624e17d619a6f83c3a7c37c349af46616f3f24f426f4d35060eba16e",
+  "primary_balanced_accuracy_ci": {
+    "ci95": [
+      0.9208416051875485,
+      0.9583444716428315
+    ],
+    "draws": 2000,
+    "seed": 2026,
+    "unit": "speaker"
+  },
+  "python": "3.12.16",
+  "registry_sha256": "629ed8ce981966fcdff9c7fad1c41693d655ec5cc547085eef25ebf79382c52d",
+  "runtime_s": 8.481758849000016,
+  "scipy": "1.17.0",
+  "scope": "Development only; oracle-bounded onset plus following transition, forced-aligned TSP labels. Not independent human confirmation or a full phone decoder.",
+  "seed": 2026,
+  "sequence_per": null,
+  "sklearn": "1.8.0",
+  "speakers": 23
+}
