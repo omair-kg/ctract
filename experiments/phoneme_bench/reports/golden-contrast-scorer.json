@@ -1,0 +1,60 @@
+{
+  "config": {
+    "code_revision": "M1 working tree; metrics fixture",
+    "hardware": "CPU",
+    "inference_mode": "UNIT TEST ONLY / no recognizer",
+    "model_revision": "NONE (gold labels supplied only to scorer)",
+    "seed": 2026,
+    "wall_seconds": null
+  },
+  "manifest_sha256": "accdd4f49f940aa97626aa722b44f6ac20d8aab574fd5fde37e8f4dffcde2dbb",
+  "metrics": {
+    "contrast": {
+      "ambiguous_reference_segments": 0,
+      "balanced_accuracy": 1.0,
+      "confusion": {
+        "<unk>": {
+          "<unk>": 1
+        },
+        "l": {
+          "l": 2
+        },
+        "w": {
+          "w": 2
+        },
+        "ɹ": {
+          "ɹ": 2
+        }
+      },
+      "coverage": 0.8571428571428571,
+      "false_accept_rate": 0.0,
+      "n": 7,
+      "negatives": 3,
+      "recall": {
+        "w": 1.0,
+        "ɹ": 1.0
+      },
+      "selective_accuracy": 1.0
+    },
+    "sequence": {
+      "deletions": 0,
+      "insertions": 0,
+      "n": 0,
+      "phone_error_rate": null,
+      "reference_phones": 0,
+      "substitutions": 0,
+      "unknown_reference_phones": 0
+    }
+  },
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "predictions_sha256": "c7cb5930a364e57d4f9f4b2002dba7ea4639b0c9c714955b53af68a4e064c12c",
+  "python": "3.12.16",
+  "registry_sha256": "4d29702cb6bbc33ef2083c7f70253f270c2390b4845d0df3149f5391b6d601b0",
+  "schema": 1,
+  "selection": {
+    "confidence_threshold": 0,
+    "corpus": null,
+    "split": "test",
+    "task": "contrast"
+  }
+}

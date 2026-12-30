@@ -1,0 +1,56 @@
+{
+  "synthetic_rabbit_wabbit_from_syllable_templates": {
+    "confusion": {
+      "R": {
+        "R": 3,
+        "W": 0
+      },
+      "W": {
+        "R": 1,
+        "W": 2
+      }
+    },
+    "recall": {
+      "R": 1.0,
+      "W": 0.6666666666666666
+    },
+    "balanced_accuracy": 0.8333333333333333,
+    "n": 6
+  },
+  "human_aligned_unknown_vowel": {
+    "confusion": {
+      "R": {
+        "R": 211,
+        "W": 92
+      },
+      "W": {
+        "R": 476,
+        "W": 229
+      }
+    },
+    "recall": {
+      "R": 0.6963696369636964,
+      "W": 0.324822695035461
+    },
+    "balanced_accuracy": 0.5105961659995787,
+    "n": 1008
+  },
+  "human_aligned_known_vowel": {
+    "confusion": {
+      "R": {
+        "R": 251,
+        "W": 52
+      },
+      "W": {
+        "R": 517,
+        "W": 188
+      }
+    },
+    "recall": {
+      "R": 0.8283828382838284,
+      "W": 0.26666666666666666
+    },
+    "balanced_accuracy": 0.5475247524752476,
+    "n": 1008
+  }
+}

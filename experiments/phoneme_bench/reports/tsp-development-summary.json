@@ -1,0 +1,12 @@
+{
+  "tsp-dev/development/contrast": {
+    "examples": 1349,
+    "speakers": 23,
+    "phones": {
+      "w": 705,
+      "l": 341,
+      "ɹ": 303
+    },
+    "confirmatory_minimum_met": false
+  }
+}
