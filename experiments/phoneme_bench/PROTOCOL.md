@@ -78,3 +78,49 @@ References:
 - [MRP Corpus paper](https://www.mdpi.com/2079-9292/15/17/3873).
 - [SpeechOcean762](https://huggingface.co/datasets/mispeech/speechocean762).
 - [Pasketti data details](https://www.drivendata.org/competitions/309/childrens-phonetic-asr/page/979/); [phonetic model](https://huggingface.co/drivendata/pasketti-phonetic).
+
+## Literal substitution audit (predeclared before licensed corpus access)
+
+The original 200-per-class / 20-speaker contrast gate can be met by canonical
+pronunciations alone. The goal is to distinguish pronunciations such as
+"wabbit" and "rabbit", so **separate the observed-class gate from the changed
+pronunciation gate**. Run the scorer-only `literal_audit.py` against the
+manually annotated test manifest *before* generating predictions. Report
+distinct speaker coverage for each primary phone, not only the union.
+For a broad R/W comparison seek 200 tokens and 20 speakers per observed class.
+For a bidirectional R↔W substitution claim, predeclare a minimum of 30
+unambiguous edited onsets and five speakers per direction. These are minimum
+coverage safeguards, not power calculations or success criteria. If sparse,
+report counts, do not claim literal substitution validation; acquire a
+separate consented, blinded-annotation panel. Report each direction separately.
+
+On definite substitutions count predictions that follow the heard phone,
+revert to the canonical phone, abstain, or return something else. A
+canonical-only oracle has zero heard-phone accuracy on definite substitutions.
+For directions meeting minimum coverage, report a 1,000-draw speaker-cluster
+bootstrap interval of heard-phone accuracy (seed 2026).
+Do not pass expected labels, raw labels, or the identity of edited examples
+to a model. Standard contrast scores remain useful but do not alone pass
+the literal-pronunciation test. For sequence PER report the original pooled
+score with unresolved reference count and the fully resolved-utterance
+sensitivity score; an unknown-reference/unknown-prediction match is not a
+successful literal identification. This filter uses annotations only and
+must not replace the pooled score. No phone-level alignment of two sequence
+lists is assumed (insertions and deletions make positional matches invalid).
+
+```sh
+python literal_audit.py --manifest /tmp/l2-test.jsonl --registry /tmp/l2-registry.json \
+  --out /tmp/literal-coverage.json
+# After predictions are frozen, use the same manifest and exact IDs.
+python literal_audit.py --manifest /tmp/l2-test.jsonl --registry /tmp/l2-registry.json \
+  --task contrast --predictions /tmp/contrast-predictions.jsonl --out /tmp/literal-results.json
+```
+
+The [publisher's public example](https://psi.engr.tamu.edu/l2-arctic-corpus-docs/)
+was used to exercise the actual importer and WAV verification: 1 utterance,
+1 unchanged W onset, 0 directed R/W substitutions. Its R→schwa edit is
+preserved in the sequence reference and not incorrectly treated as a W onset.
+The aggregate smoke report is in
+[reports/public-example-literal-audit.json](reports/public-example-literal-audit.json).
+It cannot establish sample size or accuracy; the licensed complete corpus
+remains uninspected. No recordings or annotation files are committed.

@@ -1,0 +1,62 @@
+{
+  "bidirectional_edit_coverage_met": false,
+  "broad_coverage_each_class_met": false,
+  "contrast_annotation_status": {
+    "unchanged": 1
+  },
+  "coverage_policy": {
+    "per_directed_edit_speakers": 5,
+    "per_directed_edit_tokens": 30,
+    "per_observed_class_speakers": 20,
+    "per_observed_class_tokens": 200
+  },
+  "manifest_sha256": "4a5d67bae1e210007cee2288cd3af3cd9100e1dce3c74a0cb8f91f88498dade3",
+  "observed_primary": {
+    "w": {
+      "speakers": 1,
+      "tokens": 1
+    },
+    "ɹ": {
+      "speakers": 0,
+      "tokens": 0
+    }
+  },
+  "parser_regression": {
+    "expected_R_perceived_AH0": true,
+    "separate_unchanged_W_onset": true,
+    "verified_wave_hash_duration": true
+  },
+  "prediction_sha256": null,
+  "registry_sha256": "90dacc1987b501e3821dd6998d16e0b4fdd2ba2ce0e8c738be6db8e4de963041",
+  "resolved_sequence_coverage": {
+    "speakers": 1,
+    "utterances": 1
+  },
+  "scope": "Official publisher public example: parser smoke only, not a held-out test",
+  "source_sha256": {
+    "annotation": "bb2e198e06fb6646f7f60f6548e5ed7d6d558987bad52c4d0e9a278190d88573",
+    "audio": "f4eed842118140c5e33eb9b51dfab2f898069df86ae7b0d725a46c7209afe4dc"
+  },
+  "sources": {
+    "annotation": "https://psi.engr.tamu.edu/wp-content/uploads/2018/03/lxc_arctic_a0018.txt",
+    "audio": "https://psi.engr.tamu.edu/wp-content/uploads/2018/03/lxc_arctic_a0018.wav"
+  },
+  "substitutions": {
+    "w→ɹ": {
+      "coverage_minimum_met": false,
+      "speakers": 0,
+      "tokens": 0
+    },
+    "ɹ→w": {
+      "coverage_minimum_met": false,
+      "speakers": 0,
+      "tokens": 0
+    }
+  },
+  "task": null,
+  "threshold": 0,
+  "unresolved_sequence_coverage": {
+    "speakers": 0,
+    "utterances": 0
+  }
+}
